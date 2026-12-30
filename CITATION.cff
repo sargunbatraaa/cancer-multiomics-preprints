@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use or reference these preprints, please cite this archive using the metadata below."
+type: dataset
+title: "Cancer Multi-Omics Preprints (December 2026)"
+version: "1.0.0"
+date-released: 2026-12-09
+license: CC-BY-4.0
+repository-code: "https://github.com/sargunbatraaa/cancer-multiomics-preprints"
+url: "https://mgmuhs.academia.edu/SargunsinghBatra"
+authors:
+  - family-names: "Batra"
+    given-names: "Sargunsingh Jasmeetsingh"
+    orcid: "https://orcid.org/0009-0002-8314-6947"
+    affiliation: "Institute of Biosciences and Technology (IBT), MGM University, Chhatrapati Sambhajinagar, Maharashtra, India"
+keywords:
+  - cancer multi-omics
+  - TCGA
+  - CPTAC
+  - proteogenomics
+  - phosphoproteomics
+  - tight junctions
+  - oncology
+  - UALCAN
+  - cBioPortal
+  - STRING
